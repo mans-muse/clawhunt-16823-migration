@@ -1,0 +1,14 @@
+name = "clawhunt-16823-map-travel-migration"
+version = "1.0.0"
+description = "B4 large-scale migration & upgrade, map/travel domain, hard. Harbor-style task package."
+[environment]
+dockerfile = "Dockerfile"
+[verifier]
+command = "python3 tests/verifier.py solution"
+expected = "29/29 PASS, exit 0"
+[workspace]
+command = "python3 tests/verifier.py workspace"
+expected = "fails (3/29), exit 1"
+[mutation]
+command = "python3 tools/mutation.py"
+expected = "8/8 mutants killed"
