@@ -1,0 +1,15 @@
+date: 2026-12-28T10:51:38+00:00
+python: Python 3.12.3
+
+$ python3 tools/mutation.py
+KILLED M1 coords identity (no GCJ->WGS conversion) (verifier exit 1; 27/29 passed (target=/tmp/mutant16823_ytz9hdcm/solution))
+KILLED M2 dedupe keeps older duplicate (verifier exit 1; 27/29 passed (target=/tmp/mutant16823_pt0r8zsn/solution))
+KILLED M3 booking idempotency lookup disabled (verifier exit 1; 28/29 passed (target=/tmp/mutant16823_fzlz9kxl/solution))
+KILLED M4 capacity check removed (verifier exit 1; 28/29 passed (target=/tmp/mutant16823_nte944hy/solution))
+KILLED M5 pagination offset always 0 (search) (verifier exit 1; 28/29 passed (target=/tmp/mutant16823_n6wmn0i2/solution))
+KILLED M6 fare total ignores seats (verifier exit 1; 28/29 passed (target=/tmp/mutant16823_x8l6s880/solution))
+KILLED M7 trip time not UTC (UTC+8) (verifier exit 1; 28/29 passed (target=/tmp/mutant16823_n5m8wwu5/solution))
+KILLED M8 closed stations included in search (verifier exit 1; 28/29 passed (target=/tmp/mutant16823_hs6n8t55/solution))
+
+8/8 mutants killed
+exit: 0

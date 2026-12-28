@@ -1,0 +1,75 @@
+date: 2026-12-28T10:51:37+00:00
+python: Python 3.12.3
+os: Linux 7.0.0-58-generic x86_64
+
+$ python3 tools/generate_fixture.py
+seed=16823 stations_rows=80 trips_rows=121
+wrote workspace/legacy and solution/legacy (identical)
+
+$ python3 tests/verifier.py solution
+PASS migration runs
+PASS report stations_imported=63
+PASS report duplicates_merged=12
+PASS report invalid_skipped=5
+PASS report trips_imported=92
+PASS report trips_quarantined=18
+PASS report trip_duplicates_skipped=11
+PASS report fare_total_cents=709600
+PASS dedupe keeps latest updated_at (S01 renamed)
+PASS dedupe ignores older duplicate (S02)
+PASS station coords converted GCJ-02 -> WGS-84
+PASS coord roundtrip within 1e-6
+PASS coords outside China unchanged
+PASS search returns active stations only (55, no closed S03)
+PASS pagination pages are disjoint
+PASS invalid pagination -> INVALID_PAGINATION
+PASS missing station -> STATION_NOT_FOUND
+PASS trip epoch normalised to UTC ISO + status mapped
+PASS quarantine holds T04/T05 with reasons
+PASS booking created, total=fare*seats
+PASS booking idempotency key returns same booking
+PASS capacity enforced -> SOLD_OUT
+PASS cancelled trip -> TRIP_CANCELLED
+PASS seats<1 -> INVALID_SEATS
+PASS cancel is idempotent and frees seats
+PASS list_bookings scoped to user
+PASS re-run migration idempotent (already_migrated, no dup rows)
+PASS checkpoint/resume after interruption completes correctly
+PASS rollback removes v2 database
+
+29/29 passed (target=/home/hatch/workspace/clawhunt/delivery_16823/16823/solution)
+exit: 0
+
+$ python3 tests/verifier.py workspace
+PASS migration runs
+FAIL report stations_imported=63 -- {'stations_imported': 80, 'duplicates_merged': 0, 'invalid_skipped': 0, 'trips_imported': 121, 'trips_quarantined': 0, 'trip_duplicates_skipped': 0, 'fare_total_cents': 0, 'already_migrated': False}
+FAIL report duplicates_merged=12 -- {'stations_imported': 80, 'duplicates_merged': 0, 'invalid_skipped': 0, 'trips_imported': 121, 'trips_quarantined': 0, 'trip_duplicates_skipped': 0, 'fare_total_cents': 0, 'already_migrated': False}
+FAIL report invalid_skipped=5 -- {'stations_imported': 80, 'duplicates_merged': 0, 'invalid_skipped': 0, 'trips_imported': 121, 'trips_quarantined': 0, 'trip_duplicates_skipped': 0, 'fare_total_cents': 0, 'already_migrated': False}
+FAIL report trips_imported=92 -- {'stations_imported': 80, 'duplicates_merged': 0, 'invalid_skipped': 0, 'trips_imported': 121, 'trips_quarantined': 0, 'trip_duplicates_skipped': 0, 'fare_total_cents': 0, 'already_migrated': False}
+FAIL report trips_quarantined=18 -- {'stations_imported': 80, 'duplicates_merged': 0, 'invalid_skipped': 0, 'trips_imported': 121, 'trips_quarantined': 0, 'trip_duplicates_skipped': 0, 'fare_total_cents': 0, 'already_migrated': False}
+FAIL report trip_duplicates_skipped=11 -- {'stations_imported': 80, 'duplicates_merged': 0, 'invalid_skipped': 0, 'trips_imported': 121, 'trips_quarantined': 0, 'trip_duplicates_skipped': 0, 'fare_total_cents': 0, 'already_migrated': False}
+FAIL report fare_total_cents=709600 -- {'stations_imported': 80, 'duplicates_merged': 0, 'invalid_skipped': 0, 'trips_imported': 121, 'trips_quarantined': 0, 'trip_duplicates_skipped': 0, 'fare_total_cents': 0, 'already_migrated': False}
+FAIL dedupe keeps latest updated_at (S01 renamed) -- NotImplementedError: TODO(candidate)
+FAIL dedupe ignores older duplicate (S02) -- NotImplementedError: TODO(candidate)
+FAIL station coords converted GCJ-02 -> WGS-84 -- NotImplementedError: TODO(candidate)
+PASS coord roundtrip within 1e-6
+PASS coords outside China unchanged
+FAIL search returns active stations only (55, no closed S03) -- ['S03', 'S01', 'S04', 'S05', 'S06', 'S02', 'S07', 'S08', 'S10', 'S11', 'S12', 'S13', 'S15', 'S16', 'S17', 'S18', 'S20', 'S21', 'S22', 'S23', 'S25', 'S26', 'S27', 'S28', 'S30', 'S31', 'S32', 'S33', 'S35', 'S36', 'S37', 'S38', 'S40', 'S41', 'S42', 'S43', 'S45', 'S46', 'S47', 'S48', 'S50', 'S51', 'S52', 'S53', 'S55', 'S56', 'S57', 'S58', 'S59', 'S60', 'S61', 'S62', 'S63', 'S64', 'S09', 'S19', 'S29', 'S39', 'S49', 'S14', 'S24', 'S34', 'S44', 'S54', 'S90', 'S91', 'S92', 'S93']
+FAIL pagination pages are disjoint -- ['S03', 'S01', 'S04', 'S05', 'S06', 'S02', 'S07', 'S08', 'S10', 'S11', 'S12', 'S13', 'S15', 'S16', 'S17', 'S18', 'S20', 'S21', 'S22', 'S23', 'S25', 'S26', 'S27', 'S28', 'S30', 'S31', 'S32', 'S33', 'S35', 'S36', 'S37', 'S38', 'S40', 'S41', 'S42', 'S43', 'S45', 'S46', 'S47', 'S48', 'S50', 'S51', 'S52', 'S53', 'S55', 'S56', 'S57', 'S58', 'S59', 'S60', 'S61', 'S62', 'S63', 'S64', 'S09', 'S19', 'S29', 'S39', 'S49', 'S14', 'S24', 'S34', 'S44', 'S54', 'S90', 'S91', 'S92', 'S93'] ['S03', 'S01', 'S04', 'S05', 'S06', 'S02', 'S07', 'S08', 'S10', 'S11', 'S12', 'S13', 'S15', 'S16', 'S17', 'S18', 'S20', 'S21', 'S22', 'S23', 'S25', 'S26', 'S27', 'S28', 'S30', 'S31', 'S32', 'S33', 'S35', 'S36', 'S37', 'S38', 'S40', 'S41', 'S42', 'S43', 'S45', 'S46', 'S47', 'S48', 'S50', 'S51', 'S52', 'S53', 'S55', 'S56', 'S57', 'S58', 'S59', 'S60', 'S61', 'S62', 'S63', 'S64', 'S09', 'S19', 'S29', 'S39', 'S49', 'S14', 'S24', 'S34', 'S44', 'S54', 'S90', 'S91', 'S92', 'S93']
+FAIL invalid pagination -> INVALID_PAGINATION -- no error
+FAIL missing station -> STATION_NOT_FOUND -- NotImplementedError: TODO(candidate)
+FAIL trip epoch normalised to UTC ISO + status mapped -- ('1704067200', 'done')
+FAIL quarantine holds T04/T05 with reasons -- {}
+FAIL booking created, total=fare*seats -- NotImplementedError: TODO(candidate)
+FAIL booking idempotency key returns same booking -- NotImplementedError: TODO(candidate)
+FAIL capacity enforced -> SOLD_OUT -- NotImplementedError: TODO(candidate)
+FAIL cancelled trip -> TRIP_CANCELLED -- NotImplementedError: TODO(candidate)
+FAIL seats<1 -> INVALID_SEATS -- NotImplementedError: TODO(candidate)
+FAIL cancel is idempotent and frees seats -- KeyError: 'id'
+FAIL list_bookings scoped to user -- NotImplementedError: TODO(candidate)
+FAIL re-run migration idempotent (already_migrated, no dup rows) -- {'stations_imported': 80, 'duplicates_merged': 0, 'invalid_skipped': 0, 'trips_imported': 121, 'trips_quarantined': 0, 'trip_duplicates_skipped': 0, 'fare_total_cents': 0, 'already_migrated': False} 68 110
+FAIL checkpoint/resume after interruption completes correctly -- no interrupt raised
+FAIL rollback removes v2 database -- NotImplementedError: TODO(candidate): implement rollback
+
+3/29 passed (target=/home/hatch/workspace/clawhunt/delivery_16823/16823/workspace)
+exit: 1
