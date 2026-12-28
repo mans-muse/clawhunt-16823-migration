@@ -1,0 +1,81 @@
+id,name,lat_gcj,lng_gcj,city,updated_at,status
+S01,Alpha Station,39.9087,116.3975,Beijing,2024-01-01T08:00:00,active
+S02,Beta Station,31.2304,121.4737,Shanghai,2024-01-02T08:00:00,active
+S03,Gamma Station,23.1291,113.2644,Guangzhou,2024-01-01T08:00:00,closed
+S01,Alpha Central Station,39.9090,116.3980,Beijing,2024-02-01T08:00:00,active
+S04,Broken Station,999.0,116.0,Nowhere,2024-01-01T08:00:00,active
+S05,Delta Station,30.5728,104.0668,Chengdu,2024-01-03T08:00:00,active
+S06,Epsilon Station,34.3416,108.9398,Xian,2024-01-03T08:00:00,active
+S02,Beta Old Station,31.2000,121.4000,Shanghai,2023-12-01T08:00:00,active
+S07,Zeta Station,32.0603,118.7969,Nanjing,2024-01-04T08:00:00,active
+S08,Eta Station,29.5630,106.5516,Chongqing,2024-01-04T08:00:00,active
+S09,Theta 9 Station,39.9547,116.4611,Beijing,2024-01-10T08:00:00,active
+S10,Iota 10 Station,30.9894,121.5791,Shanghai,2024-01-11T08:00:00,active
+S11,Kappa 11 Station,23.1439,113.2694,Guangzhou,2024-01-12T08:00:00,active
+S12,Lambda 12 Station,22.4169,113.9670,Shenzhen,2024-01-13T08:00:00,active
+S13,Mu 13 Station,30.4553,104.1148,Chengdu,2024-01-14T08:00:00,active
+S14,Nu 14 Station,34.4715,108.7615,Xian,2024-01-15T08:00:00,active
+S15,Xi 15 Station,31.8901,118.6952,Nanjing,2024-01-16T08:00:00,active
+S16,Omicron 16 Station,29.6614,106.6834,Chongqing,2024-01-17T08:00:00,closed
+S17,Pi 17 Station,30.4639,114.4321,Wuhan,2024-01-18T08:00:00,active
+S18,Rho 18 Station,30.3000,120.2896,Hangzhou,2024-01-19T08:00:00,active
+S19,Sigma 19 Station,39.2549,117.2881,Tianjin,2024-01-20T08:00:00,active
+S20,Tau 20 Station,31.2334,120.5843,Suzhou,2024-01-21T08:00:00,active
+S21,Upsilon 21 Station,39.9759,116.2450,Beijing,2024-01-22T08:00:00,active
+S22,Phi 22 Station,31.2452,121.7113,Shanghai,2024-01-23T08:00:00,active
+S23,Chi 23 Station,23.3004,113.0541,Guangzhou,2024-01-24T08:00:00,active
+S24,Psi 24 Station,22.7796,114.3008,Shenzhen,2024-01-25T08:00:00,closed
+S25,Omega 25 Station,30.3525,104.2824,Chengdu,2024-01-26T08:00:00,active
+S26,Theta 26 Station,34.5234,109.1380,Xian,2024-01-27T08:00:00,active
+S27,Iota 27 Station,32.0887,118.5515,Nanjing,2024-01-01T08:00:00,active
+S28,Kappa 28 Station,29.4546,106.4290,Chongqing,2024-01-02T08:00:00,active
+S29,Lambda 29 Station,30.7965,114.2391,Wuhan,2024-01-03T08:00:00,active
+S30,Mu 30 Station,30.4449,120.1580,Hangzhou,2024-01-04T08:00:00,active
+S31,Nu 31 Station,39.0266,117.4279,Tianjin,2024-01-05T08:00:00,active
+S32,Xi 32 Station,31.4562,120.7992,Suzhou,2024-01-06T08:00:00,closed
+S33,Omicron 33 Station,39.7664,116.2194,Beijing,2024-01-07T08:00:00,active
+S34,Pi 34 Station,31.3108,121.3333,Shanghai,2024-01-08T08:00:00,active
+S35,Rho 35 Station,23.3459,113.0279,Guangzhou,2024-01-09T08:00:00,active
+S36,Sigma 36 Station,22.7886,114.3027,Shenzhen,2024-01-10T08:00:00,active
+S37,Tau 37 Station,30.8048,104.2345,Chengdu,2024-01-11T08:00:00,active
+S38,Upsilon 38 Station,34.4222,108.9327,Xian,2024-01-12T08:00:00,active
+S39,Phi 39 Station,31.8896,118.5675,Nanjing,2024-01-13T08:00:00,active
+S40,Chi 40 Station,29.7411,106.4592,Chongqing,2024-01-14T08:00:00,closed
+S41,Psi 41 Station,30.5602,114.1891,Wuhan,2024-01-15T08:00:00,active
+S42,Omega 42 Station,30.4764,120.2804,Hangzhou,2024-01-16T08:00:00,active
+S43,Theta 43 Station,38.9046,117.1159,Tianjin,2024-01-17T08:00:00,active
+S44,Iota 44 Station,31.0881,120.5059,Suzhou,2024-01-18T08:00:00,active
+S45,Kappa 45 Station,39.7279,116.6384,Beijing,2024-01-19T08:00:00,active
+S46,Lambda 46 Station,31.2891,121.7195,Shanghai,2024-01-20T08:00:00,active
+S47,Mu 47 Station,23.0340,113.3782,Guangzhou,2024-01-21T08:00:00,active
+S48,Nu 48 Station,22.4039,114.2083,Shenzhen,2024-01-22T08:00:00,closed
+S49,Xi 49 Station,30.7645,104.0551,Chengdu,2024-01-23T08:00:00,active
+S50,Omicron 50 Station,34.4086,109.0371,Xian,2024-01-24T08:00:00,active
+S51,Pi 51 Station,32.2618,119.0109,Nanjing,2024-01-25T08:00:00,active
+S52,Rho 52 Station,29.3288,106.6107,Chongqing,2024-01-26T08:00:00,active
+S53,Sigma 53 Station,30.4968,114.1658,Wuhan,2024-01-27T08:00:00,active
+S54,Tau 54 Station,30.0763,120.1727,Hangzhou,2024-01-01T08:00:00,active
+S55,Upsilon 55 Station,38.9873,117.3351,Tianjin,2024-01-02T08:00:00,active
+S56,Phi 56 Station,31.3626,120.5996,Suzhou,2024-01-03T08:00:00,closed
+S57,Chi 57 Station,39.7938,116.4270,Beijing,2024-01-04T08:00:00,active
+S58,Psi 58 Station,31.0205,121.3567,Shanghai,2024-01-05T08:00:00,active
+S59,Omega 59 Station,22.9266,113.2043,Guangzhou,2024-01-06T08:00:00,active
+S60,Theta 60 Station,22.4414,113.8192,Shenzhen,2024-01-07T08:00:00,active
+S61,Iota 61 Station,30.3825,103.8924,Chengdu,2024-01-08T08:00:00,active
+S62,Kappa 62 Station,34.1501,108.8359,Xian,2024-01-09T08:00:00,active
+S63,Lambda 63 Station,32.2633,118.6358,Nanjing,2024-01-10T08:00:00,active
+S64,Mu 64 Station,29.6465,106.4393,Chongqing,2024-01-11T08:00:00,closed
+S09,Theta 9 Central Station,39.9100,116.4100,Beijing,2024-03-01T08:00:00,active
+S19,Sigma 19 Central Station,39.1500,117.1900,Tianjin,2024-03-01T08:00:00,active
+S29,Lambda 29 Central Station,30.6000,114.3200,Wuhan,2024-03-01T08:00:00,active
+S39,Phi 39 Central Station,32.0700,118.8100,Nanjing,2024-03-01T08:00:00,active
+S49,Xi 49 Central Station,30.5800,104.0800,Chengdu,2024-03-01T08:00:00,active
+S14,Nu 14 Old Station,34.3100,108.9100,Xian,2023-11-01T08:00:00,active
+S24,Psi 24 Old Station,22.5200,114.0300,Shenzhen,2023-11-01T08:00:00,closed
+S34,Pi 34 Old Station,31.2000,121.4400,Shanghai,2023-11-01T08:00:00,active
+S44,Iota 44 Old Station,31.2700,120.5500,Suzhou,2023-11-01T08:00:00,active
+S54,Tau 54 Old Station,30.2400,120.1300,Hangzhou,2023-11-01T08:00:00,active
+S90,Broken 0 Station,999.0,116.0,Nowhere,2024-01-01T08:00:00,active
+S91,Broken 1 Station,39.9,999.0,Nowhere,2024-01-01T08:00:00,active
+S92,Broken 2 Station,-999.0,116.0,Nowhere,2024-01-01T08:00:00,active
+S93,Broken 3 Station,39.9,-999.0,Nowhere,2024-01-01T08:00:00,active
